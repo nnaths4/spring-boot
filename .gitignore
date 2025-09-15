@@ -1,0 +1,54 @@
+# ------------------------
+# Carpeta de compilación y artefactos
+# ------------------------
+/target/
+/out/
+/build/
+
+# ------------------------
+# Archivos de configuración del IDE
+# ------------------------
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/.nb-gradle/
+# IntelliJ IDEA
+/.idea/
+/*.iml
+# Eclipse
+/.classpath
+/.project
+/.settings/
+
+# ------------------------
+# Archivos del sistema operativo
+# ------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------
+# Archivos de logs
+# ------------------------
+*.log
+
+# ------------------------
+# Dependencias descargadas automáticamente
+# ------------------------
+/.mvn/
+/.idea/libraries/
+
+# ------------------------
+# Archivos de Spring Boot / Maven
+# ------------------------
+spring-boot-*.jar
+dependency-reduced-pom.xml
+release.properties
+
+# ------------------------
+# Otros
+# ------------------------
+*.class
+*.jar
+*.war
+*.ear
